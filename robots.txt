@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /
+
+User-agent: GPTBot
+User-agent: Google-Extended
+Disallow: /
+
+Sitemap: https://analytics.zigsa.com/sitemap
